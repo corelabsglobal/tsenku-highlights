@@ -1,8 +1,13 @@
-// define types for the slides animation
 export interface SlideData {
-  slideTitle: string;
-  slideDescription: string;
-  slideUrl: string;
-  slideTags: string[];
-  slideImg: string;
+  slideTitle: string
+  slideDescription: string
+  slideUrl: string
+  slideTags: string[]
+  slideImg: string
+  location: {
+    from: string
+    to: string
+  }
+  time: string
+  date: string
 }
